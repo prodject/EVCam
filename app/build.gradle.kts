@@ -6,9 +6,9 @@ android {
     namespace = "com.kooo.evcam"
     compileSdk = 36
 
-    // 签名配置 (使用 AOSP 公共测试签名)
     signingConfigs {
         create("release") {
+            // Use the repository test keystore for local and CI release builds.
             storeFile = file("../keystore/release.jks")
             storePassword = "android"
             keyAlias = "apkeasytool"
